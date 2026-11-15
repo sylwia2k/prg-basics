@@ -1,0 +1,17 @@
+def f(number):
+    num_str = str(number)
+    counts = {}
+    for char in num_str:
+        counts[char] = counts.get(char, 0) + 1
+        
+    total_sum = 0
+    for char, count in counts.items():
+        if count > 1:
+            total_sum += int(char) * count
+            
+    return total_sum
+
+
+print(f(1027))
+print(f(230335))
+print(f(513553007)) 

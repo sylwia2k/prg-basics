@@ -1,0 +1,18 @@
+def f(product_code):
+    code_str = str(product_code)
+    
+    if len(code_str) != 4:
+        return False
+        
+    sum_first_three = int(code_str[0]) + int(code_str[1]) + int(code_str[2])
+    
+    expected_control = sum_first_three % 7
+    
+    actual_control = int(code_str[3])
+    
+    return expected_control == actual_control
+
+print(f'f("1082") returns {f("1082")}') 
+print(f'f("2035") returns {f("2035")}')   
+print(f'f("1114") returns {f("1114")}')    
+print(f'f("7071") returns {f("7071")}')    

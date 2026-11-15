@@ -1,0 +1,9 @@
+def sum_natural(n):
+    if n <= 1:
+        return max(0, n)
+    
+    return n + sum_natural(n - 1)
+
+wynik = sum_natural(10)
+
+print(f"Suma liczb naturalnych w zakresie <1, 10> wynosi: {wynik}")

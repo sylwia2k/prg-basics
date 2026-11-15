@@ -1,0 +1,9 @@
+def f(text):
+    text_str = str(text)
+    
+    return "-".join(text_str)
+
+print(f'f("Univesity") returns "{f("Univesity")}"')
+print(f'f("UE") returns "{f("UE")}"')
+print(f'f("x") returns "{f("x")}"')
+print(f'f("") returns "{f("")}"')
