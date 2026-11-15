@@ -1,0 +1,11 @@
+def f(card_number):
+    card_str = str(card_number)
+    
+    first_two = card_str[:2]
+    last_four = card_str[-4:]
+    
+    masked_middle = "*" * (len(card_str) - 6)
+    
+    return first_two + masked_middle + last_four
+    
+print(f("5290312400019022"))

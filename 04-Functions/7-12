@@ -1,0 +1,10 @@
+def f(n):
+    b = n-1
+    if n > 1:
+        return '*/' * b + '*'
+    elif n == 1:
+        return '*'
+    else:
+        return 'wrong number'
+
+print(f(5))

@@ -1,0 +1,11 @@
+def f(n):
+    number = 1
+    text = ''
+    while n > 0:
+        text += str(number)
+        number += 1
+        n -= 1
+    return text
+
+print(f(5))
+print(f(11))
