@@ -1,0 +1,12 @@
+a = [2, 3, 7, 5, 4]
+print(a)
+print(len(a))
+print(a[0])
+print(a[1])
+print(a[-1])
+print()
+print(int(a[0])+(int(a[-1])))
+print(a[int(len(a)//2)])
+for i in a:
+    print(i)
+    print(' ')
